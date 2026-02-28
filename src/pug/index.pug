@@ -32,66 +32,42 @@ html(lang='en')
             .row.gx-4.gx-lg-5.justify-content-center
                 .col-md-10.col-lg-8.col-xl-7
 
-                    // Post preview
-                    .post-preview
-                        a(href='post.html')
-                            h2.post-title
-                                | Man must explore, and this is exploration at its greatest
-                            h3.post-subtitle
-                                | Problems look mighty small from 150 miles up
-                        p.post-meta
-                            | Posted by
-                            a(href='#!') Start Bootstrap
-                            | on September 24, 2023
-                    
-                    // Divider
-                    hr.my-4
+                    // Post previews as Cards
+                    .row.row-cols-1.row-cols-md-2.g-4
+                        .col
+                            .card.h-100.position-relative
+                                img.card-img-top(src='https://dummyimage.com/700x350/dee2e6/6c757d.jpg', alt='...')
+                                .card-body
+                                    h2.card-title.h4 Man must explore, and this is exploration at its greatest
+                                    p.card-text Problems look mighty small from 150 miles up
+                                    a.stretched-link(href='post.html')
+                        
+                        .col
+                            .card.h-100.position-relative
+                                img.card-img-top(src='https://dummyimage.com/700x350/dee2e6/6c757d.jpg', alt='...')
+                                .card-body
+                                    h2.card-title.h4 I believe every human has a finite number of heartbeats.
+                                    p.card-text I don't intend to waste any of mine.
+                                    a.stretched-link(href='post.html')
 
-                    // Post preview
-                    .post-preview
-                        a(href='post.html')
-                            h2.post-title
-                                | I believe every human has a finite number of heartbeats. I don't intend to waste any of mine.
-                        p.post-meta
-                            | Posted by
-                            a(href='#!') Start Bootstrap
-                            | on September 18, 2023
-                    
-                    // Divider
-                    hr.my-4
+                        .col
+                            .card.h-100.position-relative
+                                img.card-img-top(src='https://dummyimage.com/700x350/dee2e6/6c757d.jpg', alt='...')
+                                .card-body
+                                    h2.card-title.h4 Science has not yet mastered prophecy
+                                    p.card-text We predict too much for the next year and yet far too little for the next ten.
+                                    a.stretched-link(href='post.html')
 
-                    // Post preview
-                    .post-preview
-                        a(href='post.html')
-                            h2.post-title
-                                | Science has not yet mastered prophecy
-                            h3.post-subtitle
-                                | We predict too much for the next year and yet far too little for the next ten.
-                        p.post-meta
-                            | Posted by
-                            a(href='#!') Start Bootstrap
-                            | on August 24, 2023
-
-                    // Divider
-                    hr.my-4
-
-                    // Post preview
-                    .post-preview
-                        a(href='post.html')
-                            h2.post-title
-                                | Failure is not an option
-                            h3.post-subtitle
-                                | Many say exploration is part of our destiny, but it’s actually our duty to future generations.
-                        p.post-meta
-                            | Posted by
-                            a(href='#!') Start Bootstrap
-                            | on July 8, 2023
-                    
-                    // Divider
-                    hr.my-4
+                        .col
+                            .card.h-100.position-relative
+                                img.card-img-top(src='https://dummyimage.com/700x350/dee2e6/6c757d.jpg', alt='...')
+                                .card-body
+                                    h2.card-title.h4 Failure is not an option
+                                    p.card-text Many say exploration is part of our destiny, but it’s actually our duty to future generations.
+                                    a.stretched-link(href='post.html')
 
                     // Pager
-                    .d-flex.justify-content-end.mb-4
+                    .d-flex.justify-content-center.mb-4
                         a.btn.btn-primary.text-uppercase(href='#!') Older Posts →
         
         include includes/footer.pug
