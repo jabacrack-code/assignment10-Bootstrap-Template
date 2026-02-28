@@ -35,39 +35,39 @@ html(lang='en')
                     // Post previews as Cards
                     .row.row-cols-1.row-cols-md-2.g-4
                         .col
-                            .card.h-100
+                            .card.h-100.position-relative
                                 img.card-img-top(src='https://dummyimage.com/700x350/dee2e6/6c757d.jpg', alt='...')
                                 .card-body
                                     h2.card-title.h4 Man must explore, and this is exploration at its greatest
                                     p.card-text Problems look mighty small from 150 miles up
-                                    a.btn.btn-primary(href='post.html') Read →
+                                    a.stretched-link(href='post.html')
                         
                         .col
-                            .card.h-100
+                            .card.h-100.position-relative
                                 img.card-img-top(src='https://dummyimage.com/700x350/dee2e6/6c757d.jpg', alt='...')
                                 .card-body
                                     h2.card-title.h4 I believe every human has a finite number of heartbeats.
                                     p.card-text I don't intend to waste any of mine.
-                                    a.btn.btn-primary(href='post.html') Read →
+                                    a.stretched-link(href='post.html')
 
                         .col
-                            .card.h-100
+                            .card.h-100.position-relative
                                 img.card-img-top(src='https://dummyimage.com/700x350/dee2e6/6c757d.jpg', alt='...')
                                 .card-body
                                     h2.card-title.h4 Science has not yet mastered prophecy
                                     p.card-text We predict too much for the next year and yet far too little for the next ten.
-                                    a.btn.btn-primary(href='post.html') Read →
+                                    a.stretched-link(href='post.html')
 
                         .col
-                            .card.h-100
+                            .card.h-100.position-relative
                                 img.card-img-top(src='https://dummyimage.com/700x350/dee2e6/6c757d.jpg', alt='...')
                                 .card-body
                                     h2.card-title.h4 Failure is not an option
                                     p.card-text Many say exploration is part of our destiny, but it’s actually our duty to future generations.
-                                    a.btn.btn-primary(href='post.html') Read →
+                                    a.stretched-link(href='post.html')
 
                     // Pager
-                    .d-flex.justify-content-end.mb-4
+                    .d-flex.justify-content-center.mb-4
                         a.btn.btn-primary.text-uppercase(href='#!') Older Posts →
         
         include includes/footer.pug
